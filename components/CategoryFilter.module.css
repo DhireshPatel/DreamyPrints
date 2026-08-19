@@ -1,0 +1,46 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  padding: 9px 18px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border);
+  background-color: var(--white);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--charcoal-light);
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.chip:hover {
+  border-color: var(--sage-dark);
+  color: var(--charcoal);
+}
+
+.chipActive {
+  background-color: var(--charcoal);
+  border-color: var(--charcoal);
+  color: var(--white);
+}
+
+.chipActive:hover {
+  color: var(--white);
+}
+
+@media (max-width: 700px) {
+  .filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .filters::-webkit-scrollbar {
+    display: none;
+  }
+}

@@ -1,0 +1,73 @@
+.section {
+  position: relative;
+  overflow: hidden;
+}
+
+.box {
+  position: relative;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  background: linear-gradient(135deg, var(--sage) 0%, var(--sage-dark) 100%);
+  border-radius: var(--radius-lg);
+  padding: 64px 40px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.thread {
+  position: absolute;
+  border: 1.5px dashed rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+}
+
+.heading {
+  position: relative;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(28px, 4vw, 42px);
+  color: var(--white);
+  margin-bottom: 14px;
+}
+
+.text {
+  position: relative;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 520px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+.ctaRow {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.ctaRow :global(.btnPrimary) {
+  background-color: var(--white);
+  color: var(--charcoal);
+}
+
+.ctaRow :global(.btnPrimary):hover {
+  background-color: var(--charcoal);
+  color: var(--white);
+}
+
+.ctaRow :global(.btnOutline) {
+  border-color: var(--white);
+  color: var(--white);
+}
+
+.ctaRow :global(.btnOutline):hover {
+  background-color: var(--white);
+  color: var(--charcoal);
+}
+
+@media (max-width: 600px) {
+  .box {
+    padding: 48px 24px;
+  }
+}

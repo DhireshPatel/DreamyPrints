@@ -1,0 +1,26 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgrakhi-combo0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBFEEA"/>
+      <stop offset="100%" stop-color="#F7FDE9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgrakhi-combo0)"/>
+  <circle cx="300" cy="245" r="140" fill="#FFFFFF" stroke="#DDE5C9" stroke-width="2"/>
+  <circle cx="300" cy="245" r="112" fill="none" stroke="#A8B88A" stroke-width="1.2" stroke-dasharray="3 6" opacity="0.7"/>
+  <g transform="translate(0,20)">
+    
+      <circle cx="300" cy="220" r="42" fill="none" stroke="#322A2B" stroke-width="5"/>
+      <circle cx="300" cy="220" r="42" fill="none" stroke="#7F9364" stroke-width="1.5" stroke-dasharray="3 5"/>
+      <path d="M300 178 L300 150 M280 190 L255 168 M320 190 L345 168" stroke="#322A2B" stroke-width="4" stroke-linecap="round"/>
+      <rect x="255" y="270" width="90" height="60" rx="10" fill="#FBFEEA" stroke="#322A2B" stroke-width="3"/>
+      <line x1="255" y1="300" x2="345" y2="300" stroke="#322A2B" stroke-width="2" opacity="0.4"/>
+    
+  </g>
+  <text x="300" y="440" font-family="Georgia, serif" font-size="27" fill="#322A2B" text-anchor="middle">Rakhi Gift Combo</text>
+  <text x="300" y="470" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#7F9364" text-anchor="middle">DREAMY PRINTS &#8212; Front View</text>
+  <circle cx="80" cy="80" r="3.5" fill="#A8B88A" opacity="0.6"/>
+  <circle cx="524" cy="100" r="3" fill="#A8B88A" opacity="0.6"/>
+  <circle cx="64" cy="510" r="3" fill="#A8B88A" opacity="0.6"/>
+  <circle cx="534" cy="524" r="4" fill="#A8B88A" opacity="0.6"/>
+</svg>

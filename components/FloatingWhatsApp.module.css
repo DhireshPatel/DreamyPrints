@@ -1,0 +1,59 @@
+.floating {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  z-index: 150;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: var(--sage-dark);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.floating:hover {
+  background-color: var(--charcoal);
+  transform: scale(1.06);
+}
+
+.floating::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-color: var(--sage-dark);
+  opacity: 0.5;
+  animation: pulse 2.4s ease-out infinite;
+  z-index: -1;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating::before {
+    animation: none;
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .floating {
+    width: 52px;
+    height: 52px;
+    bottom: 16px;
+    right: 16px;
+  }
+}

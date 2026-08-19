@@ -1,0 +1,31 @@
+.band {
+  background-color: var(--charcoal);
+  color: var(--cream-light);
+}
+
+.inner {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(22px, 3.4vw, 32px);
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.quote span {
+  color: var(--sage);
+  font-style: normal;
+}
+
+.attribution {
+  margin-top: 18px;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: rgba(247, 253, 233, 0.6);
+}

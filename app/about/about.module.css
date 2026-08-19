@@ -1,0 +1,84 @@
+.hero {
+  padding: 64px 0 48px;
+  text-align: center;
+}
+
+.heading {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(32px, 4.5vw, 48px);
+  color: var(--charcoal);
+  margin-bottom: 14px;
+}
+
+.subtext {
+  font-size: 15.5px;
+  color: var(--charcoal-light);
+  max-width: 560px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.storyWrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding: 24px 0 64px;
+}
+
+.storyImage {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+  aspect-ratio: 4 / 3;
+  background-color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.storyText p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--charcoal-light);
+  margin-bottom: 16px;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.valueCard {
+  padding: 28px 24px;
+  border-radius: var(--radius-lg);
+  background-color: var(--white);
+  border: 1px solid var(--border);
+}
+
+.valueTitle {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+
+.valueText {
+  font-size: 13.5px;
+  color: var(--charcoal-light);
+  line-height: 1.6;
+}
+
+@media (max-width: 860px) {
+  .storyWrap {
+    grid-template-columns: 1fr;
+  }
+
+  .valuesGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,68 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(50, 42, 43, 0.35);
+  z-index: 199;
+  animation: fadeIn 0.2s ease both;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(320px, 84vw);
+  background-color: var(--cream-light);
+  z-index: 200;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  padding: 20px 24px 28px;
+  animation: slideIn 0.28s ease both;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.drawerHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.logo {
+  height: 34px;
+  width: auto;
+}
+
+.closeBtn {
+  color: var(--charcoal);
+  padding: 4px;
+}
+
+.drawerLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.drawerLinks a {
+  padding: 14px 4px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--charcoal);
+  border-bottom: 1px solid var(--border);
+}
+
+.drawerFooter {
+  margin-top: auto;
+  padding-top: 24px;
+}
