@@ -192,12 +192,12 @@ const products = [
     originalPrice: 899,
     category: "Raksha Bandhan Combos",
     campaign: "Raksha Bandhan",
-    image: "/products/rakhi-combo.svg",
+    image: "/products/rakhi-combo-1.png",
     images: [
-      "/products/rakhi-combo.svg",
-      "/products/rakhi-combo-2.svg",
-      "/products/rakhi-combo-3.svg",
-      "/products/rakhi-combo-4.svg",
+      "/products/rakhi-combo-1.png",
+      "/products/rakhi-combo-2.png",
+      "/products/rakhi-combo-3.png",
+      "/products/rakhi-combo-4.png",
     ],
     description:
       "Our signature Raksha Bandhan combo — a personalized rakhi, a photo keychain, and a handwritten-style card, all in one gift box.",

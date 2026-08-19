@@ -46,7 +46,7 @@ export default function Hero() {
         <div className={`${styles.visual} floatSlow`}>
           <div className={styles.visualFrame}>
             <Image
-              src="/products/rakhi-combo.svg"
+              src="/products/rakhi-combo-1.png"
               alt="Personalized Raksha Bandhan gift combo from Dreamy Prints"
               width={420}
               height={420}
