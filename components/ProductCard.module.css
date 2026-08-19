@@ -4,7 +4,9 @@
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-sm);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -125,4 +127,17 @@
 
 .actions button {
   flex: 1;
+}
+
+/* Only for mobile */
+@media (max-width: 890px) {
+  .actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .actions a,
+  .actions button {
+    width: 100%;
+  }
 }

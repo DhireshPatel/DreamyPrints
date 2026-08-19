@@ -22,7 +22,11 @@ export default function Navbar() {
   return (
     <header className={styles.navbar}>
       <div className={styles.inner}>
-        <Link href="/" className={styles.logoLink} aria-label="Dreamy Prints home">
+        <Link
+          href="/"
+          className={styles.logoLink}
+          aria-label="Dreamy Prints home"
+        >
           <Image
             src="/logo.png"
             alt="Dreamy Prints logo"
@@ -31,8 +35,8 @@ export default function Navbar() {
             className={styles.logo}
             priority
           />
+          <h2 className={styles.logoText}>Dreamy Prints</h2>
         </Link>
-
         <nav className={styles.links}>
           {navLinks.map((link) => (
             <Link key={link.href} href={link.href}>

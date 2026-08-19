@@ -1,5 +1,13 @@
 import Link from "next/link";
-import { Key, Coffee, Shirt, Image as ImageIcon, GlassWater, Square, Gift } from "lucide-react";
+import {
+  Key,
+  Coffee,
+  Shirt,
+  Image as ImageIcon,
+  Milk,
+  Square,
+  Gift,
+} from "lucide-react";
 import { categoryMeta } from "@/data/products";
 import styles from "./ShopByCategory.module.css";
 
@@ -8,7 +16,7 @@ const ICONS = {
   Coffee,
   Shirt,
   Image: ImageIcon,
-  GlassWater,
+  Milk,
   Square,
   Gift,
 };

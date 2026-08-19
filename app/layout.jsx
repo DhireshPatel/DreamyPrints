@@ -8,12 +8,12 @@ import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} | Personalized Gifts & Raksha Bandhan Gifts`,
+    default: `${SITE_NAME}`,
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
   openGraph: {
-    title: `${SITE_NAME} | Personalized Gifts & Raksha Bandhan Gifts`,
+    title: `${SITE_NAME}`,
     description: SITE_DESCRIPTION,
     url: SITE_URL,
     siteName: SITE_NAME,

@@ -134,11 +134,11 @@ const products = [
   },
   {
     id: "6",
-    slug: "customized-glass",
+    slug: "customized-bottle",
     name: "Customized Bottle",
     price: 199,
     originalPrice: 279,
-    category: "Glasses",
+    category: "bottles",
     campaign: "Raksha Bandhan",
     image: "/products/bottle-1.png",
     images: [
@@ -148,9 +148,9 @@ const products = [
       "/products/bottle-4.png",
     ],
     description:
-      "A personalized drinking glass, printed with a photo, name, or a message that makes it unmistakably theirs.",
+      "A personalized drinking bottle, printed with a photo, name, or a message that makes it unmistakably theirs.",
     features: [
-      "Sturdy glass build",
+      "Sturdy bottle build",
       "Vivid, durable printing",
       "Dishwasher safe",
       "Simple, elegant gift",
@@ -210,6 +210,58 @@ const products = [
     badge: "BESTSELLER",
     isNew: false,
   },
+  // {
+  //   id: "9",
+  //   slug: "Inner-Colour-Cup",
+  //   name: "Customized Inner Colour Cup",
+  //   price: 599,
+  //   originalPrice: 899,
+  //   category: "Mugs",
+  //   campaign: "Raksha Bandhan",
+  //   image: "/products/inner-color-mug-1.png",
+  //   images: [
+  //     "/products/inner-color-mug-1.png",
+  //     "/products/inner-color-mug-1.png",
+  //     "/products/inner-color-mug-1.png",
+  //     "/products/inner-color-mug-1.png",
+  //   ],
+  //   description:
+  //     "Our signature Raksha Bandhan combo — a personalized rakhi, a photo keychain, and a handwritten-style card, all in one gift box.",
+  //   features: [
+  //     "Personalized rakhi thread",
+  //     "Matching photo keychain",
+  //     "Handwritten-style greeting card",
+  //     "Elegant gift box packaging",
+  //   ],
+  //   badge: "BESTSELLER",
+  //   isNew: true,
+  // },
+  // {
+  //   id: "10",
+  //   slug: "rough-tshirt",
+  //   name: "Customized Rough T-shirt",
+  //   price: 599,
+  //   originalPrice: 899,
+  //   category: "Mugs",
+  //   campaign: "Raksha Bandhan",
+  //   image: "/products/rough-tshirt-1.png",
+  //   images: [
+  //     "/products/rough-tshirt-1.png",
+  //     "/products/rough-tshirt-1.png",
+  //     "/products/rough-tshirt-1.png",
+  //     "/products/rough-tshirt-1.png",
+  //   ],
+  //   description:
+  //     "Our signature Raksha Bandhan combo — a personalized rakhi, a photo keychain, and a handwritten-style card, all in one gift box.",
+  //   features: [
+  //     "Personalized rakhi thread",
+  //     "Matching photo keychain",
+  //     "Handwritten-style greeting card",
+  //     "Elegant gift box packaging",
+  //   ],
+  //   badge: "BESTSELLER",
+  //   isNew: true,
+  // },
 ];
 
 export default products;
@@ -233,7 +285,7 @@ export const categories = [
   "Mugs",
   "T-Shirts",
   "Photo Frames",
-  "Glasses",
+  "bottles",
   "Pillows",
   "Raksha Bandhan Combos",
 ];
@@ -243,7 +295,7 @@ export const categoryMeta = [
   { name: "Mugs", icon: "Coffee" },
   { name: "T-Shirts", icon: "Shirt" },
   { name: "Photo Frames", icon: "Image" },
-  { name: "Glasses", icon: "GlassWater" },
+  { name: "bottles", icon: "Milk" },
   { name: "Pillows", icon: "Square" },
   { name: "Raksha Bandhan Combos", icon: "Gift" },
 ];
